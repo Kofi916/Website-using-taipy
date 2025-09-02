@@ -1,0 +1,2 @@
+Product name: Apple, Max price: 200, Min price: 120
+Product name: Orange, Max price: 500, Min price: 150
